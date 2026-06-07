@@ -226,14 +226,14 @@ function App() {
 
             {/* Custom Namespace Claim UI Hook: Resolves server-side geolocation claims dynamically computed via custom Auth0 Login Actions */}
             {/* Dynamic IP Metadata UI Block */}
-{user['https://cruise0.travel0.com/ip'] && (
-  <div className="mt-3 p-4 bg-slate-950/40 backdrop-blur-sm border border-white/10 rounded-xl flex justify-between items-center shadow-inner">
-    <span className="text-slate-300 font-medium font-mono text-xs">Network Access Token IP:</span>
-    <span className="bg-slate-800 text-blue-300 px-3 py-1 rounded-lg font-bold font-mono text-xs border border-blue-500/20">
-      {user['https://cruise0.travel0.com/ip']}
-    </span>
-  </div>
-)}
+            {user['https://cruise0.com/login_ip'] && (
+              <div className="mt-3 p-4 bg-slate-950/40 backdrop-blur-sm border border-white/10 rounded-xl flex justify-between items-center shadow-inner">
+                <span className="text-slate-300 font-medium font-mono text-xs">Network Access Token IP:</span>
+                <span className="bg-slate-800 text-blue-300 px-3 py-1 rounded-lg font-bold font-mono text-xs border border-blue-500/20">
+                  {user['https://cruise0.com/login_ip']}
+                </span>
+              </div>
+            )}
           </div>
         )}
       </main>
